@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="../index.css">
+        <link rel="stylesheet" href="../header/header.css">
+        <link rel="stylesheet" href="client.css">
+    
+        <script src="https://kit.fontawesome.com/7909cd16a9.js" crossorigin="anonymous"></script>
+        <script src="https://cdn.socket.io/4.3.2/socket.io.min.js"></script>
+        <script src="//code.jquery.com/jquery.min.js"></script>
+
+        <!--<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">-->
+        <!--<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>-->
+
+       
+    </head>
+    <body>
+        <!-- ****************HEDAER******************* -->
+        <header>
+            <div id="hMenu">
+        
+                <div class="hCMS">CMS</div>
+                <div class="hIcons">
+                    <a href="../client/client.html" target="_blank">
+                        <div id="itemBell" >
+                            <i class="fa-regular fa-bell fa-xl" ></i>
+                            <div class="newMessage"></div>
+                            <div class="notification">
+    
+                            </div>
+                        </div>
+                    </a>
+                    <div id="itemUser"><i class="fa-regular fa-circle-user fa-2xl"></i> <span id="username">Username</span> </div>
+                </div>
+            </div>
+        </header>
+
+
+        
+        <!-- *****************MAIN******************** -->
+        <main>
+
+            <aside class="sidePanel">
+                <div id="itemDashboard" >Dashboard</div>
+                <div id="itemStudents" >Students</div>
+                <div id="itemTasks" >Tasks</div>
+            </aside>
+
+            
+
+            <section class="mainPanel">
+            
+                <h2 class="tableName">Messages</h2>
+
+                <div id="flexDIV">
+                    <div id="chatRoom">
+                        <span>Chat room</span>
+                        <div class="room"> 
+                            <div class="chatRoomIcon"></div>
+                            <div class="chatRoomText">All</div>
+                        </div>
+                        
+                    </div>
+
+                    <div class="messageContainer">
+                        <h4 class="tableName" id="ChatRoomWith">Chat room - All</h4>
+                        <!--<div id="chatMember"></div>
+                        <h4 class="tableName">Messages</h4>-->
+                        <div id="messageBox">
+                            <ul id="messages">  
+                            </ul>
+                        </div>
+                        <div id="messageInputBox">
+                            <input id="messageInput" name='message' autocomplete="off">
+                            <button  id="sendButton">></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        
+        </main>
+
+        <!-- ****************FOOTER******************* -->
+        <footer class="footer-content"></footer>
+
+        <div id="windowMessage" style="visibility: hidden;"></div>
+
+        
+    </body>
+    <script src="client.js"></script>
+    <!--<script>
+
+    </script>-->
+
+</html>
+

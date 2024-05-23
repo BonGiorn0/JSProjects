@@ -1,0 +1,105 @@
+body{
+    margin: 0;
+    overflow: hidden;
+}
+
+/*---------- header -----------*/
+
+
+#hMenu{
+    background-color: rgb(107, 110, 107);
+    height: 50px;
+    width: 100%;
+}
+
+.hCMS{
+    position: absolute;
+    color:white;
+    margin: 13px;
+    margin-left: 16px;
+}
+
+.hIcons{
+    /*position: absolute;*/
+    float: right;
+    
+}
+
+.hIcons div{
+    /*position: absolute;*/
+    display: inline-block;
+    flex-flow: column;
+    margin: 13px;
+    color: white;
+   
+}
+
+#itemUser{
+    margin-right: 25px;
+}
+
+.hIcons :hover{
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.648);
+}
+
+.hIcons a{
+    text-decoration: none;
+}
+
+.newMessage{
+    position: absolute;
+    background-color:chocolate;
+    width: 10px;
+    height: 10px;
+    border-radius: 20px;
+    right: 143px;
+    top: -2px;
+
+    visibility: hidden;
+    animation-name: blink;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes blink{
+    0% { opacity: 1; }
+    /*25% { opacity: 0.75; }*/
+    50% { opacity: 0.5; }
+    /*75% { opacity: 0.75; }*/
+    100% { opacity: 1; }
+}
+
+.notification{
+    position: absolute;
+    height: 200px;
+    width: 100px;
+    border: 1px black solid;
+    background-color: aliceblue;
+    right: 80px;
+    top: 20px;
+    visibility:hidden;
+}
+
+#itemBell:hover .notification{
+    visibility: visible;
+}
+
+#itemBell{
+    position: relative;
+    &:after{
+        content: "";
+        position: absolute;
+        background-color:chocolate;
+        width: 10px;
+        height: 10px;
+        border-radius: 20px;
+        /*right: 143px;
+        top: -2px;*/
+        right: 1px;
+
+        animation-name: blink;
+        animation-duration: 3s;
+        animation-iteration-count: infinite;
+    }
+}

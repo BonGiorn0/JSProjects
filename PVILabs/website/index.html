@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="index.css">
+        <link rel="stylesheet" href="header/header.css">
+    
+        <script src="https://kit.fontawesome.com/7909cd16a9.js" crossorigin="anonymous"></script>
+        
+        <!--<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">-->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <!--<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>-->
+
+    </head>
+    <body>
+        <!-- ****************HEDAER******************* -->
+        <!--<iframe src="header/header.html" class="header-content"></iframe>-->
+
+        <header>
+            <div id="hMenu">
+        
+                <div class="hCMS">CMS</div>
+                <div class="hIcons">
+                    <a href="../website/client/client.html" target="_blank">
+                        <div id="itemBell" >
+                            <i class="fa-regular fa-bell fa-xl" ></i>
+                            <div class="newMessage"></div>
+                            <div class="notification">
+    
+                            </div>
+                        </div>
+                    </a>
+                    <div id="itemUser"><i class="fa-regular fa-circle-user fa-2xl"></i> <span>Username</span> </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- *****************MAIN******************** -->
+        <main>
+
+            <aside class="sidePanel">
+                <div id="itemDashboard" >Dashboard</div>
+                <div id="itemStudents" >Students</div>
+                <div id="itemTasks" >Tasks</div>
+            </aside>
+
+            <section class="mainPanel">
+                <h2 class="tableName">Students 
+                    <div class="itemAddStudent">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>    
+                </h2>
+
+                <table class="studentsTable" >
+                    <thead id="tableHeader">
+                        <tr class="headRow">
+                            <th><input type="checkbox" class="checkStatus"></th>
+                            <th>Group</th>
+                            <th>Name</th>
+                            <th>Gender</th>
+                            <th>Birthday</th>
+                            <th>Status</th>
+                            <th>Options</th>
+                        </tr>
+
+                    </thead>
+                    <tbody id="tableBody" style="background-color: white;">
+                        
+                    </tbody>
+                </table>
+
+                <div class="paginationContainer">
+                    <div id="pagination-wrapper"></div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- ****************FOOTER******************* -->
+        <footer class="footer-content"></footer>
+
+
+
+        <!-- ADD ROW DIALOG -->
+        <dialog class="dialogContent" id="addRowDialog">
+            <div class="dialogHeader">
+                <h3 id="add-delete-h3"> Add student </h3>
+                <div class="dialogClose"><i class="fa-solid fa-x"></i></div>
+            </div>
+
+            <div class="dialogMain">
+                <div class="sideLabels">
+                    <label>Group</label><br>
+                    <label>First name</label><br>
+                    <label>Last name</label><br>
+                    <label>Gender</label><br>
+                    <label>Birthday</label>
+                </div>
+
+                <form class="inputFields" id="tt" onsubmit="ttt(event)">
+                    <div>
+                        <select class="dialogFild" id="groupSelectAdd" >
+                            <option value="PZ-21">PZ-21</option>
+                            <option value="PZ-22">PZ-22</option>
+                            <option value="PZ-23">PZ-23</option>
+                            <option value="PZ-24">PZ-24</option>
+                        </select>
+                    </div><br>
+
+                    <div><input class="dialogFild" id="studentFirstNameAdd" type="text" pattern="[A-Za-z']+" maxlength="30"></div><br>
+                    <div><input class="dialogFild" id="studentLastNameAdd" type="text" pattern="[A-Za-z']+" required maxlength="30"></div><br>
+
+                    <div>
+                        <select class="dialogFild" id="genderSelectAdd">
+                            <option value="M">M</option>
+                            <option value="F">F</option>
+                        </select>
+                    </div><br>
+
+                    <div><input class="dialogFild" id="studentBirthdayAdd" type="date" required></div>
+                
+                </form>
+
+            </div>
+
+            <div class="dialogFooter">
+                <button type="submit" form="tt" class="dialogButton" id="submitAdd">OK</button>
+                <button type="button" class="dialogButton" id="canselAdd">CANCEL</button>
+            </div>
+        </dialog>
+
+        
+
+        <!-- DELETE ROW DIALOG -->
+        <dialog class="dialogContent" id="deleteRowDialog" >
+            <div class="dialogHeader">
+                <h3> Warning</h3>
+                <div class="dialogClose"><i class="fa-solid fa-x"></i></div>
+            </div>
+
+            <div class="dialogMain" id="deleteDialogMain">
+                Are you sure you want to delete user<div> Anna</div> ?
+
+            </div>
+
+            <div class="dialogFooter">
+                <button type="button" class="dialogButton" id="submitDelete">OK</button>
+                <button type="button" class="dialogButton" id="canselDelete">CANCEL</button>
+            </div>
+        </dialog>
+
+        <div id="windowMessage" style="visibility: hidden;"></div>
+
+        
+        <script src="index.js"></script>
+
+        <!--<script type="module">
+            if ('serviceWorker' in navigator) {
+              window.addEventListener('load', function() {
+                navigator.serviceWorker.register('website/js/service-worker.js').then(function(registration) {
+                  console.log('ServiceWorker registration successful with scope: ', registration.scope);
+                }, function(err) {
+                  console.log('ServiceWorker registration failed: ', err);
+                });
+              });
+            }
+        </script>-->
+        
+    </body>
+</html>
+
