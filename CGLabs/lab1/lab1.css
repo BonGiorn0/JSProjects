@@ -1,0 +1,110 @@
+*{
+    box-sizing: border-box;
+}
+
+canvas{
+    border: 1px solid;
+    /*transform:  rotateX(180deg) ;*/
+}
+
+#container{
+    text-align: center;
+    justify-content: center;
+}
+
+.dialogWindow{
+    min-width: 400px;
+    padding: 0;
+}
+
+.dialogHeader{
+    height: 40px;
+    border: 1px solid;
+    padding: 0;
+}
+
+.dialogMain{
+    border: 1px solid;
+    min-height: 400px;
+    padding: 0;
+    display: flex;
+}
+
+.dialogFooter{
+    height: 40px;
+    border: 1px solid;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dialogFooter button{
+    margin: 10px;
+    width: 80px;
+}
+
+.closeWindow{
+    font-size: 30px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 1px solid;
+    width:  30px;
+    height: 30px;
+    text-align: center;
+    line-height: 23px;
+    margin: 3px;
+    float: right;
+}
+
+.closeWindow:hover{
+    background-color: brown;
+    color: white;
+}
+
+.labels{
+    width: 50%;
+    min-height: 400px;
+    border: 1px solid;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.labels div{
+    margin-left: 60px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    justify-content: center;
+    /*border: 1px solid;*/
+}
+
+.inputs{
+    width: 50%;
+    min-height: 400px;
+    border: 1px solid;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.input{
+    height: 30px;
+    width: 170px;
+    font-size: 22px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+.inputs div{
+    margin-left: 20px;
+    /*border: 1px solid;*/
+    height: 30px;
+    margin: 12px;
+}
+
+.point{
+    max-width: 82px;
+    height: 30px;
+}

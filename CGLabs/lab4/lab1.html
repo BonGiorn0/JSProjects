@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="lab1.css">
+</head>
+<body>
+
+    <div id="container">
+        <div style="display: flex; justify-content: center; gap: 10px;">
+            <input type="file" id="input"/>
+            <div class="color-column">
+                <canvas id="canvas" width="800" height="600"></canvas>
+                <button type="button" id="convert">Convert to HSV</button>
+                <button type="button" id="color-play">Play with colors</button>
+                <button type="button" id="save">Save Image</button>
+            </div>
+            <div class="color-column convert-canvas" style="display: none;">
+                <canvas id="canvas2" width="800" height="600"></canvas>
+                <label id="diff" for="canvas2">lala</label>
+            </div>
+
+            <div class="color-column hovered-color">
+                <label  for="hovered-color">Hovered Color</label>
+                <canvas id="hovered-color" width="300" height="300"></canvas>
+            </div>
+            <div class="color-column selected-color">
+                <label  for="selected-color">Selected Color</label>
+                <canvas id="selected-color" width="300" height="300"></canvas>
+                <div class="range-container">
+                    <label for="r">R</label>
+                    <input type="range" class="input-range RGB" id="r" name="red" min="0" max="255" list="rgb"/>
+                </div>
+                <div class="range-container">
+                    <label for="g">G</label>
+                    <input type="range" class="input-range RGB" id="g" name="green" min="0" max="255" list="rgb"/>
+                </div>
+                <div class="range-container">
+                    <label for="b">B</label>
+                    <input type="range" class="input-range RGB" id="b" name="blue" min="0" max="255" list="rgb"/>
+                </div>
+                <div class="range-container">
+                    <label for="h">H</label>
+                    <input type="range" class="input-range HSV" id="h" name="hue" min="0" max="360" />
+                    <label for="h" class="HValue"></label>
+                </div>
+                <div class="range-container">
+                    <label for="s">S</label>
+                    <input type="range" class="input-range HSV" id="s" name="saturation" min="0" max="100" />
+                </div>
+                <div class="range-container">
+                    <label for="v">V</label>
+                    <input type="range" class="input-range HSV" id="v" name="value" min="0" max="100" />
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="test.js"></script>
+</body>
+</html>
